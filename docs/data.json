@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17 12:36:07",
- "total": 111,
- "joined": 13,
+ "updated": "2026-12-18 07:57:24",
+ "total": 148,
+ "joined": 24,
  "groups": [
   {
    "id": "1711408809484407",
@@ -70,8 +70,9 @@
    "id": "1737943977163983",
    "name": "Trao đổi Email Gmail Account Clone",
    "members": 16000,
-   "joined": false,
-   "keyword": "jual gmail"
+   "joined": true,
+   "keyword": "jual gmail",
+   "joinResult": "sudah join"
   },
   {
    "id": "1555506069356264",
@@ -261,8 +262,9 @@
    "id": "641603157942849",
    "name": "GRUP BAGI BAGI SALDO DANA",
    "members": 17000,
-   "joined": false,
-   "keyword": "aplikasi penghasil dana"
+   "joined": true,
+   "keyword": "aplikasi penghasil dana",
+   "joinResult": "sudah join"
   },
   {
    "id": "561947579193308",
@@ -318,8 +320,9 @@
    "id": "198079950062772",
    "name": "GMAIL RECOVERY",
    "members": 20000,
-   "joined": false,
-   "keyword": "jual beli email gmail"
+   "joined": true,
+   "keyword": "jual beli email gmail",
+   "joinResult": "sudah join"
   },
   {
    "id": "25311446855190274",
@@ -384,8 +387,9 @@
    "id": "612927259256584",
    "name": "Gmail BNS",
    "members": 16000,
-   "joined": false,
-   "keyword": "jual beli email gmail"
+   "joined": true,
+   "keyword": "jual beli email gmail",
+   "joinResult": "sudah join"
   },
   {
    "id": "1395120267903340",
@@ -440,8 +444,9 @@
    "id": "156030840918468",
    "name": "Sell and Buy Mail",
    "members": 23000,
-   "joined": false,
-   "keyword": "sell email"
+   "joined": true,
+   "keyword": "sell email",
+   "joinResult": "klik gabung dikirim"
   },
   {
    "id": "405869301994710",
@@ -503,8 +508,9 @@
    "id": "158995402830559",
    "name": "Edu Email Marketplace",
    "members": 20000,
-   "joined": false,
-   "keyword": "sell email"
+   "joined": true,
+   "keyword": "sell email",
+   "joinResult": "joined"
   },
   {
    "id": "1108584258058557",
@@ -650,22 +656,25 @@
    "id": "1230296257865240",
    "name": "Non Voice Chat, Back Office, Email and Call Center",
    "members": 45000,
-   "joined": false,
-   "keyword": "job email"
+   "joined": true,
+   "keyword": "job email",
+   "joinResult": "joined"
   },
   {
    "id": "447961873124696",
    "name": "Non Voice Chat/ Email Call Center Job Hiring",
    "members": 527000,
-   "joined": false,
-   "keyword": "job email"
+   "joined": true,
+   "keyword": "job email",
+   "joinResult": "sudah join"
   },
   {
    "id": "3025184114282099",
    "name": "Content Moderator, Chat, and Email Non-Voice PH",
    "members": 140000,
-   "joined": false,
-   "keyword": "job email"
+   "joined": true,
+   "keyword": "job email",
+   "joinResult": "joined"
   },
   {
    "id": "1357551388686560",
@@ -678,8 +687,9 @@
    "id": "1110055976534496",
    "name": "Email Marketing Services and Job (Bulk Email)",
    "members": 16000,
-   "joined": false,
-   "keyword": "job email"
+   "joined": true,
+   "keyword": "job email",
+   "joinResult": "joined"
   },
   {
    "id": "1462053528649981",
@@ -783,8 +793,9 @@
    "id": "427050725084174",
    "name": "APK PENGHASIL SALDO DANA",
    "members": 42000,
-   "joined": false,
-   "keyword": "game penghasil dana"
+   "joined": true,
+   "keyword": "game penghasil dana",
+   "joinResult": "sudah join"
   },
   {
    "id": "1443752503790860",
@@ -792,6 +803,265 @@
    "members": 1900,
    "joined": false,
    "keyword": "game penghasil dana"
+  },
+  {
+   "id": "1160150274353389",
+   "name": "BUY AND SELL GMAIL",
+   "members": 0,
+   "joined": false,
+   "keyword": "jual gmail"
+  },
+  {
+   "id": "1523715459314296",
+   "name": "TOKO GMAIL [JUAL/BELI GMAIL]",
+   "members": 0,
+   "joined": false,
+   "keyword": "jual gmail"
+  },
+  {
+   "id": "1145555815104366",
+   "name": "Jual beli gmail fresh and old INDO",
+   "members": 0,
+   "joined": false,
+   "keyword": "jual gmail"
+  },
+  {
+   "id": "796111636151980",
+   "name": "JUAL BELI AKUN GMAIL FRESH & BEKAS",
+   "members": 0,
+   "joined": false,
+   "keyword": "jual gmail"
+  },
+  {
+   "id": "1984228115332118",
+   "name": "Jual 200 akun Gmail fresh nama manusia",
+   "members": 0,
+   "joined": false,
+   "keyword": "jual email"
+  },
+  {
+   "id": "556267188918917",
+   "name": "Buy old Gmail accounts bulk",
+   "members": 0,
+   "joined": false,
+   "keyword": "buy Gmail"
+  },
+  {
+   "id": "1538380806445482",
+   "name": "Game penghasil uang tercepat dan legit",
+   "members": 0,
+   "joined": false,
+   "keyword": "game penghasil uang"
+  },
+  {
+   "id": "1152453116045665",
+   "name": "Ngumpulin cuan walaupun sedikit",
+   "members": 0,
+   "joined": false,
+   "keyword": "game penghasil uang"
+  },
+  {
+   "id": "1808011309454002",
+   "name": "uang kertas dengan koin juga lumayan",
+   "members": 0,
+   "joined": false,
+   "keyword": "game penghasil uang"
+  },
+  {
+   "id": "1016686563999578",
+   "name": "Game penghasil uang terbukti bisa tarik saldo",
+   "members": 0,
+   "joined": false,
+   "keyword": "game penghasil uang"
+  },
+  {
+   "id": "2228007311110805",
+   "name": "Game penghasil uang terbaru 2026 yang legit",
+   "members": 0,
+   "joined": false,
+   "keyword": "game penghasil uang"
+  },
+  {
+   "id": "1903004724457716",
+   "name": "GAME PENGHASIL UANG INDONESIA",
+   "members": 0,
+   "joined": false,
+   "keyword": "game penghasil uang"
+  },
+  {
+   "id": "1852529758335892",
+   "name": "Game penghasil uang gampang tanpa syarat",
+   "members": 0,
+   "joined": false,
+   "keyword": "game penghasil uang"
+  },
+  {
+   "id": "338835297777001",
+   "name": "APLIKASI PENGHASIL DANA, OVO, GOPAY DLL",
+   "members": 0,
+   "joined": false,
+   "keyword": "aplikasi penghasil dana"
+  },
+  {
+   "id": "2118656748781211",
+   "name": "Aplikasi viral penghasil uang",
+   "members": 0,
+   "joined": false,
+   "keyword": "aplikasi penghasil uang"
+  },
+  {
+   "id": "2122490731746319",
+   "name": "APLIKASI PENGHASIL UANG TERBARU",
+   "members": 0,
+   "joined": false,
+   "keyword": "aplikasi penghasil uang"
+  },
+  {
+   "id": "121442704570972",
+   "name": "Apk penghasil uang cepat dari hp",
+   "members": 0,
+   "joined": false,
+   "keyword": "aplikasi penghasil uang"
+  },
+  {
+   "id": "322754858926868",
+   "name": "APLIKASI PENGHASIL UANG",
+   "members": 0,
+   "joined": false,
+   "keyword": "aplikasi penghasil uang"
+  },
+  {
+   "id": "888746032006340",
+   "name": "APLIKASI PENGHASIL UANG 2025-2026",
+   "members": 0,
+   "joined": false,
+   "keyword": "aplikasi penghasil uang"
+  },
+  {
+   "id": "531235781372849",
+   "name": "APLIKASI PENGHASIL UANG TERBARU 2",
+   "members": 0,
+   "joined": false,
+   "keyword": "aplikasi penghasil uang"
+  },
+  {
+   "id": "3995509560508871",
+   "name": "APLIKASI PENGHASIL UANG 1",
+   "members": 0,
+   "joined": false,
+   "keyword": "aplikasi penghasil uang"
+  },
+  {
+   "id": "695711930210552",
+   "name": "Gmail buy and sell",
+   "members": 0,
+   "joined": false,
+   "keyword": "sell Gmail"
+  },
+  {
+   "id": "466444884282187",
+   "name": "Gmail buy and Sell",
+   "members": 0,
+   "joined": false,
+   "keyword": "sell Gmail"
+  },
+  {
+   "id": "752506249188988",
+   "name": "Gmail buy and sell 2",
+   "members": 0,
+   "joined": false,
+   "keyword": "buy Gmail"
+  },
+  {
+   "id": "1612089233562351",
+   "name": "Gmail seller group",
+   "members": 0,
+   "joined": false,
+   "keyword": "sell Gmail"
+  },
+  {
+   "id": "1920335672101483",
+   "name": "Gmail (Buy and Sell)",
+   "members": 0,
+   "joined": false,
+   "keyword": "buy Gmail"
+  },
+  {
+   "id": "1656539235154437",
+   "name": "Gmail Buy Sell Bangladesh",
+   "members": 0,
+   "joined": false,
+   "keyword": "buy Gmail"
+  },
+  {
+   "id": "977792066447091",
+   "name": "Gmail Buy Sell And Google Voice Support",
+   "members": 0,
+   "joined": false,
+   "keyword": "buy Gmail"
+  },
+  {
+   "id": "469396661998287",
+   "name": "GMAIL BUY SELL GROUP",
+   "members": 0,
+   "joined": false,
+   "keyword": "sell Gmail"
+  },
+  {
+   "id": "3952249638234293",
+   "name": "gmail buy & sell group (bd)",
+   "members": 0,
+   "joined": false,
+   "keyword": "buy Gmail"
+  },
+  {
+   "id": "206238517733741",
+   "name": "Gmail buy and sell 3",
+   "members": 0,
+   "joined": false,
+   "keyword": "sell Gmail"
+  },
+  {
+   "id": "545066453791018",
+   "name": "Google Voice & Gmail Buy Sell",
+   "members": 0,
+   "joined": false,
+   "keyword": "buy Gmail"
+  },
+  {
+   "id": "396906134680953",
+   "name": "Gmail Buy Sell - Tt Tp Gv Tf Tn",
+   "members": 0,
+   "joined": false,
+   "keyword": "sell Gmail"
+  },
+  {
+   "id": "1317848179483807",
+   "name": "Gmail buy sell in Bangladesh",
+   "members": 0,
+   "joined": false,
+   "keyword": "sell Gmail"
+  },
+  {
+   "id": "807420173481637",
+   "name": "gmail buy & sell",
+   "members": 0,
+   "joined": false,
+   "keyword": "buy Gmail"
+  },
+  {
+   "id": "1195402629037891",
+   "name": "Gmail Trusted Buyers",
+   "members": 0,
+   "joined": false,
+   "keyword": "buy Gmail"
+  },
+  {
+   "id": "691602044324492",
+   "name": "Gmail Dollar Euro Pound Global Trading",
+   "members": 0,
+   "joined": false,
+   "keyword": "sell Gmail"
   }
  ],
  "tasks": [
@@ -953,61 +1223,87 @@
  "history": {
   "1122319122810488": {
    "name": "APLIKASI PENGHASIL UANG 2025",
-   "at": "2026-12-17T02:00:36",
-   "ok": true,
-   "why": "terkirim (belum terverifikasi)",
-   "stage": "posted"
+   "at": "2026-12-17T00:00:00",
+   "ok": false,
+   "why": "composer tidak ditemukan",
+   "stage": "find_composer",
+   "camp": "gmail_3500",
+   "text_hash": "219729d78ad384da69b4f3407703f92f64442875",
+   "fails": 0
   },
   "768077580390137": {
    "name": "PENGHASIL SALDO DANA CEPAT",
-   "at": "2026-12-17T04:16:05",
-   "ok": true,
-   "why": "terkirim (belum terverifikasi)",
-   "stage": "posted"
+   "at": "2026-12-17T00:00:00",
+   "ok": false,
+   "why": "CHECKPOINT: checkpoint",
+   "stage": "open",
+   "camp": "duitnova",
+   "text_hash": "76024f91d5621599625f4fd59845e7ed1a679e52",
+   "fails": 0
   },
   "1902291336450884": {
    "name": "GAME PENGHASIL SALDO DANA",
-   "at": "2026-12-17T04:17:02",
-   "ok": true,
-   "why": "    OK | menunggu persetujuan admin (stage=pending)"
+   "at": "2026-12-17T00:00:00",
+   "ok": false,
+   "why": "editor tidak muncul",
+   "stage": "find_editor",
+   "camp": "gmail_2200",
+   "text_hash": "768e00958e89184c96a252b84d5d4a87c6427bb0",
+   "fails": 0
   },
   "8764992493607785": {
    "name": "Gmail recovery center",
-   "at": "2026-12-17T04:25:03",
-   "ok": true,
-   "why": "    OK | menunggu persetujuan admin (stage=pending)"
+   "at": "2026-12-17T00:00:00",
+   "ok": false,
+   "why": "CHECKPOINT: checkpoint",
+   "stage": "open",
+   "camp": "gmail_2200",
+   "text_hash": "01c56ccc13d26a320101d7ccf335948d6e681744",
+   "fails": 0
   },
   "464967524871642": {
    "name": "Berbagi apk penghasil saldo dana gratis",
-   "at": "2026-12-17T09:15:36",
-   "ok": true,
-   "why": "    OK | terkirim (belum terverifikasi) (stage=posted)"
+   "at": "2026-12-17T00:00:00",
+   "ok": false,
+   "why": "composer tidak ditemukan",
+   "stage": "find_composer",
+   "camp": "duitnova",
+   "text_hash": "14185dc927d59426abfec83c2a36bf2cabcb6220",
+   "fails": 0
   },
   "25311446855190274": {
    "name": "rpw : gmail maker",
-   "at": "2026-12-17T09:23:11",
-   "ok": true,
-   "why": "    OK | terkirim (belum terverifikasi) (stage=posted)"
+   "at": "2026-12-17T00:00:00",
+   "ok": false,
+   "why": "teks tidak masuk editor",
+   "stage": "set_text",
+   "camp": "cuankita",
+   "text_hash": "ab4fcbb5bd2cd53fbc8c84b6686cebadaec0e2ca",
+   "fails": 0
   },
   "1125211996216038": {
    "name": "APK PENGHASIL UANG 2025/2026",
-   "at": "2026-12-17T12:11:26",
-   "ok": true,
-   "why": "OK menunggu persetujuan admin (pending)",
+   "at": "2026-12-17T00:00:00",
+   "ok": false,
+   "why": "composer tidak ditemukan",
+   "stage": "find_composer",
    "camp": "duitnova",
-   "text_hash": "b9b5c78ddc80d73b4e7592506e5681256ae4b623"
+   "text_hash": "b9b5c78ddc80d73b4e7592506e5681256ae4b623",
+   "fails": 0
   },
   "804587687629127": {
    "name": "Gmail",
-   "at": "2026-12-17T12:15:41",
-   "ok": true,
-   "why": "OK terkirim (dialog tertutup) (posted)",
+   "at": "2026-12-17T00:00:00",
+   "ok": false,
+   "why": "CHECKPOINT: checkpoint",
+   "stage": "open",
    "camp": "gmail_4000",
-   "text_hash": "59f6d9ee96f0c348ac565bcc72f5bd5b01b25595"
+   "text_hash": "59f6d9ee96f0c348ac565bcc72f5bd5b01b25595",
+   "fails": 0
   },
   "1414926081991543": {
    "name": "apk penghasil uang 2026 terbukti membayar",
-   "at": "2026-12-17T12:29:03",
+   "at": "2026-12-17T22:28:56",
    "ok": true,
    "why": "menunggu persetujuan admin",
    "stage": "pending",
@@ -1016,19 +1312,150 @@
   },
   "348876219960870": {
    "name": "ADMIN APLIKASI PENGHASIL UANG TERBARU",
-   "at": "2026-12-17T11:47:51",
-   "ok": true,
-   "why": "menunggu persetujuan admin",
-   "stage": "pending"
+   "at": "2026-12-17T00:00:00",
+   "ok": false,
+   "why": "CHECKPOINT: checkpoint",
+   "stage": "open",
+   "camp": "duitnova",
+   "text_hash": "f3a3de74fb3dd098dbac0120329f7e61d9f97326",
+   "fails": 0
   },
   "980137734286956": {
    "name": "APK PENGHASIL UANG",
-   "at": "2026-12-17T12:06:59",
+   "at": "2026-12-17T22:31:51",
+   "ok": true,
+   "why": "menunggu persetujuan admin",
+   "stage": "pending",
+   "camp": "gmail_4000",
+   "text_hash": "35da406715533e20faecd01865ed551b6137c66d"
+  },
+  "1711408809484407": {
+   "name": "Grup penghasil (baru approved)",
+   "at": "2026-12-17T00:00:00",
+   "ok": false,
+   "why": "composer tidak ditemukan",
+   "stage": "find_composer",
+   "camp": "wa_7000",
+   "text_hash": "850147a3adc392197ba2bf36dfe8f9d4099238bd",
+   "fails": 0
+  },
+  "404477330856602": {
+   "name": "Berbagi Apk Penghasil Uang Online",
+   "at": "2026-12-17T00:00:00",
+   "ok": false,
+   "why": "teks tidak masuk editor",
+   "stage": "set_text",
+   "camp": "gmail_3500",
+   "text_hash": "a211f475ae2413adde00d70ef1812e5cf2d7a3fb",
+   "fails": 0
+  },
+  "447961873124696": {
+   "name": "Non Voice Chat/ Email Call Center Job Hiring",
+   "at": "2026-12-17T00:00:00",
+   "ok": false,
+   "why": "CHECKPOINT: checkpoint",
+   "stage": "open",
+   "camp": "gmail_4000",
+   "text_hash": "8a9ab75f92c1c3571c42a247468afe92cc26df38",
+   "fails": 0
+  },
+  "3025184114282099": {
+   "name": "Content Moderator, Chat, and Email Non-Voice PH",
+   "at": "2026-12-17T00:00:00",
+   "ok": false,
+   "why": "composer tidak ditemukan",
+   "stage": "find_composer",
+   "camp": "gmail_3500",
+   "text_hash": "3138d4761eb9c12fd65002503848e0fbb727610f",
+   "fails": 0
+  },
+  "1230296257865240": {
+   "name": "Non Voice Chat, Back Office, Email and Call Center",
+   "at": "2026-12-17T00:00:00",
+   "ok": false,
+   "why": "CHECKPOINT: checkpoint",
+   "stage": "open",
+   "camp": "gmail_4000",
+   "text_hash": "0cda76c97aa5adcf0233f649747017fa97a7381e",
+   "fails": 0
+  },
+  "427050725084174": {
+   "name": "APK PENGHASIL SALDO DANA",
+   "at": "2026-12-17T00:00:00",
+   "ok": false,
+   "why": "CHECKPOINT: checkpoint",
+   "stage": "open",
+   "camp": "gmail_2500",
+   "text_hash": "d54d951463570fc09de5f71b1acd29c2810991f9",
+   "fails": 0
+  },
+  "156030840918468": {
+   "name": "Sell and Buy Mail",
+   "at": "2026-12-17T00:00:00",
+   "ok": false,
+   "why": "teks tidak masuk editor",
+   "stage": "set_text",
+   "camp": "wa_7000",
+   "text_hash": "17ed764a4a2532b95ae23dbc9e8486071746083a",
+   "fails": 0
+  },
+  "198079950062772": {
+   "name": "GMAIL RECOVERY",
+   "at": "2026-12-17T00:00:00",
+   "ok": false,
+   "why": "teks tidak masuk editor",
+   "stage": "set_text",
+   "camp": "gmail_2500",
+   "text_hash": "9e5d36cd25dcd5584f3ebb6d339447e2783d24bd",
+   "fails": 0
+  },
+  "158995402830559": {
+   "name": "Edu Email Marketplace",
+   "at": "2026-12-17T00:00:00",
+   "ok": false,
+   "why": "composer tidak ditemukan",
+   "stage": "find_composer",
+   "camp": "gmail_3500",
+   "text_hash": "f31192716cea8e4b177253ee6087126ad5228fb1",
+   "fails": 0
+  },
+  "641603157942849": {
+   "name": "GRUP BAGI BAGI SALDO DANA",
+   "at": "2026-12-17T00:00:00",
+   "ok": false,
+   "why": "CHECKPOINT: checkpoint",
+   "stage": "open",
+   "camp": "overcuan",
+   "text_hash": "8cb4d69b55979524de06e1571fbe310e8054c977",
+   "fails": 0
+  },
+  "1737943977163983": {
+   "name": "Trao đổi Email Gmail Account Clone",
+   "at": "2026-12-17T22:26:38",
    "ok": true,
    "why": "terkirim (dialog tertutup)",
    "stage": "posted",
    "camp": "gmail_3500",
-   "text_hash": "f31192716cea8e4b177253ee6087126ad5228fb1"
+   "text_hash": "38a980caa41ea53d7b1ada78ee68562a518c37a8"
+  },
+  "1110055976534496": {
+   "name": "Email Marketing Services and Job (Bulk Email)",
+   "at": "2026-12-17T22:24:21",
+   "ok": true,
+   "why": "terkirim (dialog tertutup)",
+   "stage": "posted",
+   "camp": "wa_7000",
+   "text_hash": "898366ec550cf67f84dc5c7b053de0cd17fe1123"
+  },
+  "612927259256584": {
+   "name": "Gmail BNS",
+   "at": "2026-12-17T00:00:00",
+   "ok": false,
+   "why": "CHECKPOINT: checkpoint",
+   "stage": "open",
+   "camp": "cuankita",
+   "text_hash": "e24e6a05b6ec0de999eeffec529c8d1137db7709",
+   "fails": 0
   }
  }
 }
