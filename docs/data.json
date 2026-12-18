@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18 07:57:24",
- "total": 148,
+ "updated": "2026-12-18 08:06:05",
+ "total": 166,
  "joined": 24,
  "groups": [
   {
@@ -1062,6 +1062,132 @@
    "members": 0,
    "joined": false,
    "keyword": "sell Gmail"
+  },
+  {
+   "id": "766668916456105",
+   "name": "JUAL BELI GMAIL/INSTAGRAM/FB",
+   "members": 0,
+   "joined": false,
+   "keyword": "beli Gmail"
+  },
+  {
+   "id": "916308708149137",
+   "name": "JUAL BELI GMAIL FRESH / OLD",
+   "members": 0,
+   "joined": false,
+   "keyword": "beli Gmail"
+  },
+  {
+   "id": "4640798829537997",
+   "name": "Jual Beli Account Gmails",
+   "members": 0,
+   "joined": false,
+   "keyword": "beli Gmail"
+  },
+  {
+   "id": "1685094939457476",
+   "name": "JUAL BELI GMAIL INDONESIA 🇮🇩🌟",
+   "members": 0,
+   "joined": false,
+   "keyword": "beli Gmail"
+  },
+  {
+   "id": "1183851467414613",
+   "name": "JUAL BELI AKUN GMAIL",
+   "members": 0,
+   "joined": false,
+   "keyword": "beli Gmail"
+  },
+  {
+   "id": "1307815461446706",
+   "name": "Jual beli akun Gmail Indonesia",
+   "members": 0,
+   "joined": false,
+   "keyword": "beli Gmail"
+  },
+  {
+   "id": "1844893089650363",
+   "name": "GMAIL PREMIUM CUMA 3K",
+   "members": 0,
+   "joined": false,
+   "keyword": "beli Gmail"
+  },
+  {
+   "id": "3689496727880725",
+   "name": "MARKET JUAL BELI GMAIL",
+   "members": 0,
+   "joined": false,
+   "keyword": "beli Gmail"
+  },
+  {
+   "id": "3517246565119216",
+   "name": "GMAIL BUYYER AND SELLER",
+   "members": 0,
+   "joined": false,
+   "keyword": "beli Gmail"
+  },
+  {
+   "id": "1511949706755298",
+   "name": "Jual beli Gmail freshh",
+   "members": 0,
+   "joined": false,
+   "keyword": "beli Gmail"
+  },
+  {
+   "id": "27397323613231938",
+   "name": "Lapak Akun Gmail Murah",
+   "members": 0,
+   "joined": false,
+   "keyword": "beli Gmail"
+  },
+  {
+   "id": "826030826693173",
+   "name": "JUAL BELI GMAIL FRESH DAN BEKAS",
+   "members": 0,
+   "joined": false,
+   "keyword": "beli Gmail"
+  },
+  {
+   "id": "1711128850214516",
+   "name": "Jual beli akun gmail fresh",
+   "members": 0,
+   "joined": false,
+   "keyword": "beli Gmail"
+  },
+  {
+   "id": "918112227883984",
+   "name": "Jual Beli Gmail Fresh atau Bekas",
+   "members": 0,
+   "joined": false,
+   "keyword": "beli Gmail"
+  },
+  {
+   "id": "794668310046888",
+   "name": "JUAL BELI AKUN GMAIL 2",
+   "members": 0,
+   "joined": false,
+   "keyword": "beli Gmail"
+  },
+  {
+   "id": "1197963666982435",
+   "name": "BELI GMAIL BARU PER GMAIL 2K-2,5K",
+   "members": 0,
+   "joined": false,
+   "keyword": "beli Gmail"
+  },
+  {
+   "id": "1132373433861168",
+   "name": "Where to buy old Gmail accounts",
+   "members": 0,
+   "joined": false,
+   "keyword": "beli Gmail"
+  },
+  {
+   "id": "987087311957177",
+   "name": "JALUR APLIKASI PENGHASIL SALDO DANA OVO GOPAY",
+   "members": 0,
+   "joined": false,
+   "keyword": "game penghasil dana"
   }
  ],
  "tasks": [
@@ -1223,13 +1349,13 @@
  "history": {
   "1122319122810488": {
    "name": "APLIKASI PENGHASIL UANG 2025",
-   "at": "2026-12-17T00:00:00",
+   "at": "2026-12-18T08:05:51",
    "ok": false,
-   "why": "composer tidak ditemukan",
-   "stage": "find_composer",
+   "why": "editor tidak muncul",
+   "stage": "find_editor",
    "camp": "gmail_3500",
    "text_hash": "219729d78ad384da69b4f3407703f92f64442875",
-   "fails": 0
+   "fails": 1
   },
   "768077580390137": {
    "name": "PENGHASIL SALDO DANA CEPAT",
@@ -1263,13 +1389,13 @@
   },
   "464967524871642": {
    "name": "Berbagi apk penghasil saldo dana gratis",
-   "at": "2026-12-17T00:00:00",
+   "at": "2026-12-18T08:03:24",
    "ok": false,
    "why": "composer tidak ditemukan",
    "stage": "find_composer",
    "camp": "duitnova",
    "text_hash": "14185dc927d59426abfec83c2a36bf2cabcb6220",
-   "fails": 0
+   "fails": 1
   },
   "25311446855190274": {
    "name": "rpw : gmail maker",
@@ -1283,13 +1409,13 @@
   },
   "1125211996216038": {
    "name": "APK PENGHASIL UANG 2025/2026",
-   "at": "2026-12-17T00:00:00",
+   "at": "2026-12-18T08:01:37",
    "ok": false,
-   "why": "composer tidak ditemukan",
-   "stage": "find_composer",
+   "why": "editor tidak muncul",
+   "stage": "find_editor",
    "camp": "duitnova",
    "text_hash": "b9b5c78ddc80d73b4e7592506e5681256ae4b623",
-   "fails": 0
+   "fails": 1
   },
   "804587687629127": {
    "name": "Gmail",
